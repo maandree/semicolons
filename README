@@ -13,7 +13,7 @@ DESCRIPTION
 	If more than one file is specified, each successfully
 	processed file will have its line count output in the format
 
-		  "%s:%*s%zu\n", <file>, <some positive integer>, "", <#semicolons in code>
+		"%s:%*s%zu\n", <file>, <some positive integer>, "", <#semicolons in code>
 
 	The total for all processed files is printed on the last line
 	with the format
